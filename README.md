@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Priyadharshini M 👋
 
-<!--
-**Priyadharshini-0609/Priyadharshini-0609** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year B.Sc Computer Science Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Interested in Python and Web Development.
+- Building projects using Python and Django.
+- Learning new technologies and improving my programming skills.
+- Passionate about creating useful applications.
+
+### Technical Skills
+- **Programming:** Python, Java
+- **Web Development:** HTML, CSS, JavaScript, Django, Bootstrap
+- **Database:** SQL, SQLite
+- **Tools:** Git, GitHub, VS Code
+
+### Featured Projects
+- **PlacementReady** – Django-based placement preparation platform.
+- **GovGuide** – Government scheme guidance project.
+- **My Portfolio** – Personal portfolio website.
+
+### Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/priyadharshini-m-920a863a2/)
+- [GitHub](https://github.com/Priyadharshini-0609)
+
+⭐ Thanks for visiting my profile!
